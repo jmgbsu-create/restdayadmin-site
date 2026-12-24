@@ -808,3 +808,17 @@ p { margin: 0; }
 @media (min-width: 1000px) {
   .quote-grid { grid-template-columns: repeat(4, 1fr); gap: 1rem; }
 }
+
+/* Founder photo (Dec 2026) */
+.founder-photo {
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--white);
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+.cred .founder-ig { margin-top: 0.8rem; }
+.cred .founder-ig a { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: var(--teal); text-underline-offset: 3px; }
